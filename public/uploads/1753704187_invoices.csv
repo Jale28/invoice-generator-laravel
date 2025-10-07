@@ -1,4 +1,0 @@
-customer_email,invoice_number,invoice_date,due_date,total_amount
-alice@example.com,INV1001,01/07/2025,15/07/2025,1200
-bob@example.com,INV1002,02/07/2025,16/07/2025,850
-charlie@example.com,INV1003,03/07/2025,17/07/2025,500
